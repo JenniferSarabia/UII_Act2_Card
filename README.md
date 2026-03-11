@@ -1,16 +1,15 @@
 # myapp
 
-A new Flutter project.
+# Mi promp a la AI
+Desarrollar una aplicación en Dart y Flutter de nivel intermedio con una estructura de archivo único. La interfaz debe tener un AppBar personalizado de 80px de altura en color azul corporativo (0xFF004691), que integre un botón de menú (leading), un título compuesto por un icono circular blanco con el símbolo storefront seguido de una columna con el nombre de la marca 'URBA Y FLOW' en negrita máxima y el eslogan 'Estilo callejero'. En el centro del encabezado, insertar un contenedor de búsqueda expandido con bordes circulares de radio 20 y fondo semi-transparente, que incluya un TextField con un ícono de lupa y el texto 'Buscar...'. El encabezado finaliza con una sección de acciones que muestra el saludo 'Hola invitado' junto a un ícono de perfil de usuario.
 
-## Getting Started
+El cuerpo de la aplicación debe estar envuelto en un SingleChildScrollView sobre un fondo azul claro (0xFFE1E9F8). La estructura principal consiste en una columna que organiza: primero, un Hero Banner con un gradiente lineal azul, bordes redondeados y tipografía de impacto y luego abajo una breve descripcion que diga "Tu estilo tu flow" en blanco en el mismo contenedor; segundo, secciones de productos encabezadas por títulos en azul oscuro (0xFF002D5E) y negrita. El catálogo se debe desplegar mediante un Grid de productos de dos columnas que utilice un GridView.builder con NeverScrollableScrollPhysics para evitar conflictos de scroll. Cada tarjeta de producto debe ser un contenedor blanco con elevación, sombra suave y bordes de radio 15, dividida internamente en una imagen superior (usando ClipRRect para los bordes) y una columna inferior de texto que alinee verticalmente el nombre del producto, el precio original tachado (opcional) y el precio actual destacado en azul.
 
-This project is a starting point for a Flutter application.
+Finalmente, definir una clase de modelo 'Product' con atributos para el nombre, precio, precio antiguo y URL de imagen, alimentando la interfaz mediante listas de objetos. El diseño debe cerrar con un contenedor de pie de página (Footer) en azul oscuro que abarque todo el ancho, mostrando el nombre de la marca y el crédito del autor 'Jennifer Santos 5J' en los extremos.
 
-A few resources to get you started if this is your first Flutter project:
+Para que la app se vea equilibrada, quiero manejar bien los tamaños de letra en el encabezado, el nombre 'URBA Y FLOW' debe ir en tamaño 17 con la negrita más gruesa para que resalte, mientras que el eslogan de abajo debe ser discreto, en tamaño 10 el texto de 'Buscar...' en la barra lo quiero en 13 para que se vea estándar para el banner principal, necesito que el título grite con un tamaño de 24, y los nombres de las secciones como 'RECIÉN AGREGADOS' deben estar en 18 para separar bien el contenido. En las tarjetas de los productos, el nombre debe ser de 12 para que quepa bien, y el precio actual debe destacar en tamaño 14 y color azul fuerte; si hay un precio viejo tachado, que sea muy chiquito, de 9. Finalmente, en el pie de página, mi firma 'Jennifer Santos 6J' debe verse elegante en tamaño 11, para que se note quién hizo el código pero sin quitarle protagonismo a la marca
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Mi diseño
+![alt text](image-1.png)
+![alt text](image.png)
+![alt text](image-2.png)
